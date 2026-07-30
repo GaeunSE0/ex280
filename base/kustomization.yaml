@@ -9,4 +9,4 @@ resources:
 configMapGenerator:
   - name: exoplanets-content
     literals:
-      - index.html=<h1>Exoplanets v1.1.0</h1>
+      - index.html=<h1>Exoplanets v1.1.1</h1>
